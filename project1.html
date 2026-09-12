@@ -1,0 +1,1994 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nithish S | Data Scientist Portfolio</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+
+        /* =========================
+           BASIC RESET
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f8f7ff;
+            color: #333;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        section {
+            scroll-margin-top: 80px;
+        }
+
+
+        /* =========================
+           NAVBAR
+        ========================= */
+
+        header {
+            height: 75px;
+            background: white;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 0 6%;
+
+            border-top: 2px solid #222;
+
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+
+        /* Logo */
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: #8b3df5;
+        }
+
+
+        .logo span {
+            color: #ff715b;
+        }
+
+
+        /* Navigation */
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            position: relative;
+            display: block;
+            color: #333;
+            font-size: 13px;
+            font-weight: 600;
+            padding: 28px 10px;
+            transition: 0.3s;
+        }
+
+        /* Orange line above and below the selected menu */
+        nav ul li a::before,
+        nav ul li a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: #ff715b;
+            transform: scaleX(0);
+            transition: 0.3s ease;
+        }
+
+        nav ul li a::before {
+            top: 0;
+        }
+
+        nav ul li a::after {
+            bottom: 0;
+        }
+
+        nav ul li a:hover,
+        nav ul li a.active {
+            color: #ff715b;
+        }
+
+        nav ul li a:hover::before,
+        nav ul li a:hover::after,
+        nav ul li a.active::before,
+        nav ul li a.active::after {
+            transform: scaleX(1);
+        }
+
+
+        /* =========================
+           HOME
+        ========================= */
+
+        .hero {
+            min-height: 620px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 70px 8%;
+            gap: 50px;
+        }
+
+
+        .content {
+            width: 55%;
+        }
+
+
+        .small-title {
+            color: #9291aa;
+            letter-spacing: 2px;
+            font-weight: 600;
+            font-size: 15px;
+            margin-bottom: 10px;
+        }
+
+
+        h1 {
+            font-size: 48px;
+            line-height: 1.3;
+            color: #41416b;
+            font-weight: 500;
+        }
+
+
+        h1 span {
+            font-weight: 700;
+        }
+
+
+        .typing {
+            color: #8b3df5;
+            border-right: 2px solid #8b3df5;
+            padding-right: 5px;
+        }
+
+
+        .description {
+            margin-top: 20px;
+            max-width: 650px;
+
+            color: #666;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+
+        /* Buttons */
+
+        .buttons {
+            margin-top: 30px;
+
+            display: flex;
+            gap: 15px;
+        }
+
+
+        .btn {
+            display: inline-block;
+
+            padding: 13px 30px;
+
+            border-radius: 10px;
+
+            font-size: 14px;
+            font-weight: 600;
+
+            transition: 0.3s;
+        }
+
+
+        .primary {
+            background: #8b3df5;
+            color: white;
+        }
+
+
+        .secondary {
+            border: 1px solid #8b3df5;
+            color: #8b3df5;
+            background: white;
+        }
+
+
+        .btn:hover {
+            transform: translateY(-4px);
+        }
+
+
+        /* Profile */
+
+        .profile {
+            width: 395px;
+            height: 420px;
+
+            border-radius: 100%;
+
+            object-fit: cover;
+
+            border: 8px solid white;
+
+            box-shadow: 0 12px 0px rgba(0, 0, 0, 0.15);
+        }
+
+
+        /* =========================
+           COMMON SECTION TITLE
+        ========================= */
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 55px;
+        }
+
+
+        .section-title h5 {
+            color: #8b3df5;
+            letter-spacing: 3px;
+            font-size: 15px;
+            margin-bottom: 10px;
+        }
+
+
+        .section-title h2 {
+            color: #41416b;
+            font-size: 38px;
+        }
+
+
+        .section-title p {
+            color: #777;
+            margin-top: 10px;
+        }
+
+
+        /* =========================
+           ABOUT
+        ========================= */
+
+        .about {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            gap: 100px;
+
+            padding: 100px 8%;
+
+            background: white;
+        }
+
+
+        .about-img {
+            width: 45%;
+        }
+
+
+        .about-img img {
+            width: 90%;
+            max-width: 400px;
+
+            border-radius: 10px;
+
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .15);
+        }
+
+
+        .about-text {
+            width: 55%;
+        }
+
+
+        .about-text h5 {
+            color: #8d89b9;
+            letter-spacing: 3px;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+
+        .about-text h2 {
+            font-size: 40px;
+            line-height: 1.3;
+            margin-bottom: 20px;
+            color: #222;
+        }
+
+
+        .about-text h2 span {
+            color: #8b3df5;
+        }
+
+
+        .about-text p {
+            color: #666;
+            line-height: 1.9;
+            margin-bottom: 30px;
+        }
+
+
+        /* Social icons */
+
+        .social {
+            display: flex;
+            gap: 18px;
+            margin-bottom: 30px;
+        }
+
+
+        .social a {
+            width: 50px;
+            height: 50px;
+
+            border: 2px solid #000;
+
+            border-radius: 50%;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            color: #000;
+            background: white;
+
+            font-size: 20px;
+
+            transition: .3s;
+        }
+
+
+        .social a:hover {
+            background: #8b3df5;
+            color: #fff;
+            border-color: #8b3df5;
+
+            transform: translateY(-4px);
+        }
+
+
+        /* =========================
+           SERVICES
+        ========================= */
+
+        .services {
+            padding: 100px 8%;
+            background: #f8f7ff;
+        }
+
+
+        .service-container {
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 25px;
+        }
+
+
+        .service-card {
+            background: white;
+
+            padding: 35px 25px;
+
+            text-align: center;
+
+            border-radius: 12px;
+
+            transition: .3s;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, .05);
+        }
+
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, .1);
+        }
+
+
+        .service-card i {
+            font-size: 40px;
+            color: #8b3df5;
+            margin-bottom: 20px;
+        }
+
+
+        .service-card h3 {
+            margin-bottom: 15px;
+            color: #41416b;
+        }
+
+
+        .service-card p {
+            color: #777;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+
+        /* =========================
+           SKILLS
+        ========================= */
+
+        .skills {
+            padding: 100px 8%;
+            background: white;
+        }
+
+
+        .skills-container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+
+        .skill {
+            margin-bottom: 25px;
+        }
+
+
+        .skill-info {
+            display: flex;
+            justify-content: space-between;
+
+            margin-bottom: 8px;
+
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+
+        .skill-bar {
+            width: 100%;
+            height: 10px;
+
+            background: #eee;
+
+            border-radius: 10px;
+
+            overflow: hidden;
+        }
+
+
+        .skill-progress {
+            height: 100%;
+
+            background: #8b3df5;
+
+            border-radius: 10px;
+        }
+
+
+        .python {
+            width: 90%;
+        }
+
+        .sql {
+            width: 80%;
+        }
+
+        .datascience {
+            width: 80%;
+        }
+
+        .ml {
+            width: 75%;
+        }
+
+        .htmlcss {
+            width: 80%;
+        }
+
+        .github {
+            width: 70%;
+        }
+
+
+        /* =========================
+           RESUME
+        ========================= */
+
+        .resume {
+            padding: 100px 8%;
+            background: #f8f7ff;
+        }
+
+
+        .timeline {
+            max-width: 900px;
+            margin: auto;
+
+            border-left: 3px solid #8b3df5;
+
+            padding-left: 35px;
+        }
+
+
+        .timeline-item {
+            position: relative;
+
+            background: white;
+
+            padding: 25px;
+
+            margin-bottom: 30px;
+
+            border-radius: 10px;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, .05);
+        }
+
+
+        .timeline-item::before {
+            content: "";
+
+            position: absolute;
+
+            width: 15px;
+            height: 15px;
+
+            background: #8b3df5;
+
+            border-radius: 50%;
+
+            left: -44px;
+            top: 30px;
+        }
+
+
+        .timeline-item h3 {
+            color: #41416b;
+            margin-bottom: 8px;
+        }
+
+
+        .timeline-item h4 {
+            color: #8b3df5;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+
+        .timeline-item p {
+            color: #777;
+            line-height: 1.7;
+        }
+
+
+        /* =========================
+           PROJECTS
+        ========================= */
+
+        .projects {
+            padding: 100px 8%;
+            background: white;
+        }
+
+
+        .project-container {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 30px;
+        }
+
+
+        .project-card {
+            background: #f8f7ff;
+
+            border-radius: 12px;
+
+            overflow: hidden;
+
+            transition: .3s;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, .05);
+        }
+
+
+        .project-card:hover {
+            transform: translateY(-8px);
+        }
+
+
+        .project-image {
+            height: 200px;
+
+            background: #ddd;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 50px;
+            color: #8b3df5;
+        }
+
+
+        .project-content {
+            padding: 25px;
+        }
+
+
+        .project-content h3 {
+            color: #41416b;
+            margin-bottom: 10px;
+        }
+
+
+        .project-content p {
+            color: #777;
+            font-size: 13px;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+
+        .project-tech {
+            color: #8b3df5;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+
+        /* =========================
+           CERTIFICATES
+        ========================= */
+
+        .certificates {
+            padding: 100px 8%;
+            background: #f8f7ff;
+        }
+
+
+        .certificate-container {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 25px;
+        }
+
+
+        .certificate-card {
+            background: white;
+
+            padding: 30px;
+
+            border-radius: 12px;
+
+            text-align: center;
+
+            box-shadow: 0 5px 20px rgba(0, 0, 0, .05);
+        }
+
+
+        .certificate-card i {
+            font-size: 45px;
+            color: #8b3df5;
+            margin-bottom: 20px;
+        }
+
+
+        .certificate-card h3 {
+            color: #41416b;
+            margin-bottom: 10px;
+        }
+
+
+        .certificate-card p {
+            color: #777;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+
+        /* =========================
+           CONTACT
+        ========================= */
+
+        .contact {
+            padding: 100px 8%;
+            background: white;
+        }
+
+
+        .contact-container {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 50px;
+
+            max-width: 1000px;
+
+            margin: auto;
+        }
+
+
+        .contact-info h3 {
+            font-size: 28px;
+            color: #41416b;
+
+            margin-bottom: 20px;
+        }
+
+
+        .contact-info p {
+            color: #777;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+
+            gap: 15px;
+
+            margin-bottom: 20px;
+        }
+
+
+        .contact-item i {
+            width: 45px;
+            height: 45px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            border-radius: 50%;
+
+            background: #8b3df5;
+            color: white;
+        }
+
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+
+            padding: 14px;
+
+            margin-bottom: 15px;
+
+            border: 1px solid #ddd;
+ 
+            border-radius: 8px;
+
+            outline: none;
+
+            font-size: 14px;
+        }
+
+
+        .contact-form textarea {
+            height: 150px;
+            resize: none;
+        }
+
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #8b3df5;
+        }
+
+        .form-status {
+            margin-top: 10px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .form-status.success {
+            color: #2e7d32;
+        }
+
+        .form-status.error {
+            color: #c62828;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background: #222;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 30px;
+        }
+
+
+        footer p {
+            font-size: 13px;
+            color: #ccc;
+        }
+
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media(max-width: 900px) {
+
+            header {
+                padding: 0 20px;
+            }
+
+
+            nav {
+                display: none;
+            }
+
+
+            .hero {
+                flex-direction: column-reverse;
+
+                text-align: center;
+
+                padding: 80px 20px;
+            }
+
+
+            .content {
+                width: 100%;
+            }
+
+
+            h1 {
+                font-size: 34px;
+            }
+
+
+            .profile {
+                width: 280px;
+                height: 280px;
+            }
+
+
+            .buttons {
+                justify-content: center;
+            }
+
+
+            .about {
+                flex-direction: column;
+
+                text-align: center;
+
+                padding: 80px 20px;
+            }
+
+
+            .about-img,
+            .about-text {
+                width: 100%;
+            }
+
+
+            .about-img img {
+                max-width: 320px;
+            }
+
+
+            .social {
+                justify-content: center;
+            }
+
+
+            .service-container {
+                grid-template-columns: 1fr 1fr;
+            }
+
+
+            .project-container {
+                grid-template-columns: 1fr 1fr;
+            }
+
+
+            .certificate-container {
+                grid-template-columns: 1fr 1fr;
+            }
+
+
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+
+        @media(max-width: 600px) {
+
+            .service-container,
+            .project-container,
+            .certificate-container {
+                grid-template-columns: 1fr;
+            }
+
+
+            .section-title h2 {
+                font-size: 30px;
+            }
+
+
+            .about-text h2 {
+                font-size: 30px;
+            }
+
+
+            .social a {
+                width: 45px;
+                height: 45px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         NAVBAR
+    ========================= -->
+
+    <header>
+
+        <div class="logo">
+            <span>PROFILE</span>
+
+        </div>
+
+
+        <nav>
+
+            <ul>
+
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+
+                <li>
+                    <a href="#about">About</a>
+                </li>
+
+                <li>
+                    <a href="#services">Services</a>
+                </li>
+
+                <li>
+                    <a href="#resume">Resume</a>
+                </li>
+
+                <li>
+                    <a href="#projects">projects</a>
+                </li>
+
+                <li>
+                    <a href="#certificates">Certificates</a>
+                </li>
+
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- =========================
+         HOME
+    ========================= -->
+
+    <section class="hero" id="home">
+
+
+        <div class="content">
+
+            <div class="small-title">
+                HELLO
+            </div>
+
+
+            <h1>
+
+                I'm <span>Nithish S</span><br>
+
+                a <span class="typing"></span>
+
+            </h1>
+
+
+            <p class="description">
+
+                Welcome to my portfolio! I'm Nithish S, an aspiring
+                Data Scientist with a passion for Python, SQL,
+                Machine Learning, Artificial Intelligence and
+                Data Analytics.
+
+            </p>
+
+
+            <div class="buttons">
+
+                <a href="#contact" class="btn primary">
+                    Hire Me
+                </a>
+
+
+                <a href="#projects" class="btn secondary">
+                    Portfolio
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div>
+
+            <img
+                class="profile"
+                src="my photo 1.jpeg"
+                alt="Nithish S">
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         ABOUT
+    ========================= -->
+
+    <section class="about" id="about">
+
+
+        <div class="about-img">
+
+            <img
+                src="my photo 1.jpeg"
+                alt="Nithish S">
+
+        </div>
+
+
+        <div class="about-text">
+
+            <h5>
+                WHO AM I?
+            </h5>
+
+
+            <h2>
+
+                I'm <span>Nithish S</span>,
+                a Data Science Student &
+                Python Developer
+
+            </h2>
+
+
+            <p>
+
+                I am a B.Tech student passionate about
+                Data Science, Artificial Intelligence,
+                Machine Learning, Python, SQL and
+                Data Analytics.
+
+                I enjoy building intelligent applications,
+                solving real-world problems and continuously
+                improving my technical skills.
+
+            </p>
+
+
+            <!-- SOCIAL ICONS -->
+
+            <div class="social">
+
+                <a href="https://github.com/Nithish2006-ui"
+                   target="_blank"
+                   title="GitHub">
+
+                    <i class="fab fa-github"></i>
+
+                </a>
+
+
+                <a href="https://www.linkedin.com/in/nithish-s-6937b5297/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BymKCiCw8TQuhgWvvkJXerA%3D%3D"
+                   target="_blank"
+                   title="LinkedIn">
+
+                    <i class="fab fa-linkedin-in"></i>
+
+                </a>
+
+
+                <a href="https://www.instagram.com/_.nithishhhhh/"
+                   target="_blank"
+                   title="Instagram">
+
+                    <i class="fab fa-instagram"></i>
+
+                </a>
+
+
+                <a href="mailto:nithishsaravanan2006@gmail.com"
+                   title="Email">
+
+                    <i class="fas fa-envelope"></i>
+
+                </a>
+
+            </div>
+
+
+            <a href="resume.pdf"
+               target="_blank"
+               class="btn primary">
+
+                Download CV
+
+            </a>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         SERVICES
+    ========================= -->
+
+    <section class="services" id="services">
+
+
+        <div class="section-title">
+
+            <h5>
+                WHAT I DO
+            </h5>
+
+            <h2>
+                My Services
+            </h2>
+
+            <p>
+                Technologies and areas I work with
+            </p>
+
+        </div>
+
+
+        <div class="service-container">
+
+
+            <div class="service-card">
+
+                <i class="fas fa-chart-line"></i>
+
+                <h3>
+                    Data Science
+                </h3>
+
+                <p>
+                    Data analysis, visualization and
+                    extracting useful insights from data.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <i class="fab fa-python"></i>
+
+                <h3>
+                    Python Development
+                </h3>
+
+                <p>
+                    Developing Python applications and
+                    solving programming problems.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <i class="fas fa-robot"></i>
+
+                <h3>
+                    Machine Learning
+                </h3>
+
+                <p>
+                    Building machine learning models
+                    for real-world applications.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <i class="fas fa-code"></i>
+
+                <h3>
+                    Web Development
+                </h3>
+
+                <p>
+                    Creating responsive and modern
+                    websites using HTML and CSS.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+
+    <!-- =========================
+         RESUME
+    ========================= -->
+
+    <section class="resume" id="resume">
+
+
+        <div class="section-title">
+
+            <h5>
+                MY JOURNEY
+            </h5>
+
+            <h2>
+                Resume
+            </h2>
+
+        </div>
+
+
+        <div class="timeline">
+
+
+            <div class="timeline-item">
+
+                <h3>
+                    B.Tech Engineering
+                </h3>
+
+                <h4>
+                    Engineering Student
+                </h4>
+
+                <p>
+
+                    Currently pursuing my B.Tech degree
+                    and developing my skills in programming,
+                    Data Science and Artificial Intelligence.
+
+                </p>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <h3>
+                    Python & Data Science
+                </h3>
+
+                <h4>
+                    Technical Learning
+                </h4>
+
+                <p>
+
+                    Learning Python, SQL, Data Analytics,
+                    Machine Learning and Deep Learning
+                    through academic and practical projects.
+
+                </p>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <h3>
+                    Certification
+                </h3>
+
+                <h4>
+                    Infosys Springboard
+                </h4>
+
+                <p>
+
+                    Completed technical learning programs
+                    related to Python, Artificial Intelligence
+                    and Deep Learning.
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+        <div style="text-align:center; margin-top:40px;">
+
+            <a href="C:\port folio1\Nithish_S_Resume_Template2.pdf"
+               target="_blank"
+               class="btn primary">
+
+                View Resume
+
+            </a>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         PROJECTS
+    ========================= -->
+
+    <section class="projects" id="projects">
+
+
+        <div class="section-title">
+
+            <h5>
+                MY WORK
+            </h5>
+
+            <h2>
+                Recent Projects
+            </h2>
+
+            <p>
+                Some of my technical projects
+            </p>
+
+        </div>
+
+
+        <div class="project-container">
+
+
+            <!--  PROJECTS 1 -->
+
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <i class="fas fa-brain"></i>
+
+                </div>
+
+
+                <div class="project-content">
+
+                    <h3>
+                        Healthcare Diagnostics and Treatment
+                    </h3>
+
+                    <p>
+
+                        An AI-based system that assists in diagnosing diseases and recommending 
+                        suitable treatment options
+                        based on patient symptoms and medical history..
+
+                    </p>
+
+                    <div class="project-tech">
+
+                        Python | AI | Machine Learning
+
+                    </div>
+
+
+                    <a href="https://github.com/Nithish2006-ui/-Healthcare-Diagnostics-and-Treatment"
+                       target="_blank"
+                       class="btn secondary">
+                          GitHub
+                    </a>
+                </div>
+
+            </div>
+
+
+
+            <!--  PROJECT 2 -->
+
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <i class="fas fa-calendar-alt"></i>
+
+                </div>
+
+
+                <div class="project-content">
+
+                    <h3>
+                        Car sales Prediction
+                    </h3>
+
+                    <p>
+
+                        Predicting the resale price of used cars using regression models trained 
+                        on real listing data (brand, showroom price, mileage, fuel type, ownership history, and more).
+
+                    </p>
+
+                    <div class="project-tech">
+
+                        Python | ML 
+
+                    </div>
+
+
+                    <a href="https://github.com/yourusername/Smart Timetable Scheduler"
+                    target="_blank"
+                    class="btn secondary">
+                        GitHub
+                       </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!--  PROJECT 3 -->
+
+            <div class="project-card">
+
+                <div class="project-image">
+
+                    <i class="fas fa-globe"></i>
+
+                </div>
+
+
+                <div class="project-content">
+
+                    <h3>
+                        Personal CodeFolio
+                    </h3>
+
+                    <p>
+
+                        A responsive personal portfolio website
+                        created to showcase my skills, projects
+                        and achievements.
+
+                    </p>
+
+                    <div class="project-tech">
+
+                        HTML | CSS | JavaScript
+
+                    </div>
+
+                    <a href="https://github.com/yourusername/AI-Internship-Recommendation"
+                       target="_blank"
+                       class="btn secondary">
+                           Live Demo
+                    </a>
+                    
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         CERTIFICATES
+    ========================= -->
+
+    <section class="certificates" id="certificates">
+
+
+        <div class="section-title">
+
+            <h5>
+                ACHIEVEMENTS
+            </h5>
+
+            <h2>
+                Certificates
+            </h2>
+
+        </div>
+
+
+        <div class="certificate-container">
+
+
+            <div class="certificate-card">
+
+                <i class="fab fa-python"></i>
+
+                <h3>
+                    Python Certificate
+                </h3>
+
+                <p>
+                    Python programming certification.
+                </p>
+
+                <a href="Python.pdf"
+                       target="_blank"
+                       class="btn secondary">
+                          View Certificate
+                    </a>
+
+            </div>
+
+
+            <div class="certificate-card">
+
+                <i class="fas fa-brain"></i>
+
+                <h3>
+                    Deep Learning
+                </h3>
+
+                <p>
+                    Deep Learning for Developers.
+                </p>
+
+               <a href="Deep Learning.pdf"
+                       target="_blank"
+                       class="btn secondary">
+                          View Certificate
+                    </a>
+
+
+            </div>
+
+
+            <div class="certificate-card">
+
+                <i class="fas fa-robot"></i>
+
+                <h3>
+                    Artificial Intelligence
+                </h3>
+
+                <p>
+                    Artificial Intelligence certification.
+                </p>
+
+                <a href="Artifical Intelligence.pdf"
+                       target="_blank"
+                       class="btn secondary">
+                          View Certificate
+                    </a>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         CONTACT
+    ========================= -->
+
+    <section class="contact" id="contact">
+
+
+        <div class="section-title">
+
+            <h5>
+                GET IN TOUCH
+            </h5>
+
+            <h2>
+                Contact Me
+            </h2>
+
+        </div>
+
+
+        <div class="contact-container">
+
+
+            <div class="contact-info">
+
+                <h3>
+                    Let's work together
+                </h3>
+
+
+                <p>
+
+                    I'm interested in Data Science,
+                    Machine Learning, Python development
+                    and technology projects.
+
+                    Feel free to contact me.
+
+                </p>
+
+
+                <div class="contact-item">
+
+                    <i class="fas fa-envelope"></i>
+
+                    <span>
+                        nithishsaravanan2006@gmail.com
+                    </span>
+
+                </div>
+
+
+                <div class="contact-item">
+                     <a href="https://www.linkedin.com/in/nithish-s-6937b5297/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BymKCiCw8TQuhgWvvkJXerA%3D%3D"
+                   target="_blank"
+                   title="LinkedIn">
+
+                    <i class="fab fa-linkedin-in"></i>
+
+                </a>
+
+
+                    <span>
+                        LinkedIn
+                    </span>
+
+                </div>
+
+
+                <div class="contact-item">
+                    <a href="https://github.com/Nithish2006-ui"
+                   target="_blank"
+                   title="GitHub">
+
+                    <i class="fab fa-github"></i>
+
+                </a>
+
+                    <span>
+                        GitHub
+                    </span>
+
+                </div>
+
+
+            </div>
+
+
+
+            <form id="contactForm" class="contact-form"
+                  action="https://formspree.io/f/xaeypynq"
+                  method="POST">
+
+
+                <input
+                    type="text"
+                    name="Name"
+                    placeholder="Your Name"
+                    required>
+
+
+                <input
+                    type="email"
+                    name="Email"
+                    placeholder="Your Email"
+                    required>
+
+
+                <input
+                    type="text"
+                    name="Subject"
+                    placeholder="Subject">
+
+
+                <textarea
+                    name="Message"
+                    placeholder="Your Message"
+                    required></textarea>
+
+
+                <button
+                    type="submit"
+                    class="btn primary">
+
+                    Send Message
+
+                </button>
+
+                <p id="formStatus" class="form-status"></p>
+
+
+            </form>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Nithish S |
+            Data Science Portfolio |
+            All Rights Reserved
+
+        </p>
+
+    </footer>
+
+
+
+    <!-- =========================
+         TYPING SCRIPT
+    ========================= -->
+
+    <script>
+
+        const words = [
+            "Data Scientist",
+            "Python Developer",
+            "Machine Learning Enthusiast"
+        ];
+
+        let wordIndex = 0;
+        let charIndex = 0;
+        let deleting = false;
+
+        const typingElement =
+            document.querySelector(".typing");
+
+
+        function typeEffect() {
+
+            const currentWord =
+                words[wordIndex];
+
+
+            if (!deleting) {
+
+                typingElement.textContent =
+                    currentWord.substring(0, charIndex + 1);
+
+                charIndex++;
+
+
+                if (charIndex === currentWord.length) {
+
+                    deleting = true;
+
+                    setTimeout(typeEffect, 1500);
+
+                    return;
+                }
+
+            } else {
+
+                typingElement.textContent =
+                    currentWord.substring(0, charIndex - 1);
+
+                charIndex--;
+
+
+                if (charIndex === 0) {
+
+                    deleting = false;
+
+                    wordIndex++;
+
+                    if (wordIndex === words.length) {
+                        wordIndex = 0;
+                    }
+
+                }
+
+            }
+
+
+            setTimeout(
+                typeEffect,
+                deleting ? 60 : 120
+            );
+
+        }
+
+
+        typeEffect();
+
+
+        /* =========================
+           ACTIVE NAVBAR EFFECT
+        ========================= */
+
+        const navLinks = document.querySelectorAll("nav ul li a");
+
+        const sections = document.querySelectorAll("section[id]");
+
+
+        /* Change active menu when clicked */
+
+        navLinks.forEach(link => {
+
+            link.addEventListener("click", function () {
+
+                navLinks.forEach(item => {
+                    item.classList.remove("active");
+                });
+
+                this.classList.add("active");
+
+            });
+
+        });
+
+
+        /* Change active menu while scrolling */
+
+        window.addEventListener("scroll", () => {
+
+            let current = "home";
+
+            sections.forEach(section => {
+
+                const sectionTop = section.offsetTop - 120;
+
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute("id");
+                }
+
+            });
+
+            navLinks.forEach(link => {
+
+                link.classList.remove("active");
+
+                if (link.getAttribute("href") === "#" + current) {
+                    link.classList.add("active");
+                }
+
+            });
+
+        });
+
+
+        /* =========================
+           CONTACT FORM (Formspree AJAX)
+        ========================= */
+
+        const contactForm = document.getElementById("contactForm");
+        const formStatus = document.getElementById("formStatus");
+
+        contactForm.addEventListener("submit", function (e) {
+
+            e.preventDefault();
+
+            const formData = new FormData(contactForm);
+
+            formStatus.textContent = "Sending...";
+            formStatus.className = "form-status";
+
+            fetch(contactForm.action, {
+                method: "POST",
+                body: formData,
+                headers: {
+                    "Accept": "application/json"
+                }
+            })
+            .then(response => {
+                if (response.ok) {
+                    formStatus.textContent = "Thanks! Your message has been sent.";
+                    formStatus.className = "form-status success";
+                    contactForm.reset();
+                } else {
+                    formStatus.textContent = "Oops! Something went wrong. Please try again.";
+                    formStatus.className = "form-status error";
+                }
+            })
+            .catch(() => {
+                formStatus.textContent = "Network error. Please try again later.";
+                formStatus.className = "form-status error";
+            });
+
+        });
+
+    </script>
+
+
+</body>
+
+</html>
