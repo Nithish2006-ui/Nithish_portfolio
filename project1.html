@@ -799,7 +799,7 @@
             margin-bottom: 15px;
 
             border: 1px solid #ddd;
- 
+
             border-radius: 8px;
 
             outline: none;
@@ -817,6 +817,19 @@
         .contact-form input:focus,
         .contact-form textarea:focus {
             border-color: #8b3df5;
+        }
+
+        /* Send button */
+
+        .contact-form button {
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .contact-form button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
         }
 
         .form-status {
@@ -989,44 +1002,18 @@
 
         <div class="logo">
             <span>PROFILE</span>
-
         </div>
 
-
         <nav>
-
             <ul>
-
-                <li>
-                    <a href="#home">Home</a>
-                </li>
-
-                <li>
-                    <a href="#about">About</a>
-                </li>
-
-                <li>
-                    <a href="#services">Services</a>
-                </li>
-
-                <li>
-                    <a href="#resume">Resume</a>
-                </li>
-
-                <li>
-                    <a href="#projects">projects</a>
-                </li>
-
-                <li>
-                    <a href="#certificates">Certificates</a>
-                </li>
-
-                <li>
-                    <a href="#contact">Contact</a>
-                </li>
-
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#projects">projects</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
-
         </nav>
 
     </header>
@@ -1039,58 +1026,34 @@
 
     <section class="hero" id="home">
 
-
         <div class="content">
 
             <div class="small-title">
                 HELLO
             </div>
 
-
             <h1>
-
                 I'm <span>Nithish S</span><br>
-
                 a <span class="typing"></span>
-
             </h1>
 
-
             <p class="description">
-
                 Welcome to my portfolio! I'm Nithish S, an aspiring
                 Data Scientist with a passion for Python, SQL,
                 Machine Learning, Artificial Intelligence and
                 Data Analytics.
-
             </p>
 
-
             <div class="buttons">
-
-                <a href="#contact" class="btn primary">
-                    Hire Me
-                </a>
-
-
-                <a href="#projects" class="btn secondary">
-                    Portfolio
-                </a>
-
+                <a href="#contact" class="btn primary">Hire Me</a>
+                <a href="#projects" class="btn secondary">Portfolio</a>
             </div>
 
         </div>
 
-
         <div>
-
-            <img
-                class="profile"
-                src="my photo 1.jpeg"
-                alt="Nithish S">
-
+            <img class="profile" src="my photo 1.jpeg" alt="Nithish S">
         </div>
-
 
     </section>
 
@@ -1102,34 +1065,21 @@
 
     <section class="about" id="about">
 
-
         <div class="about-img">
-
-            <img
-                src="my photo 1.jpeg"
-                alt="Nithish S">
-
+            <img src="my photo 1.jpeg" alt="Nithish S">
         </div>
-
 
         <div class="about-text">
 
-            <h5>
-                WHO AM I?
-            </h5>
-
+            <h5>WHO AM I?</h5>
 
             <h2>
-
                 I'm <span>Nithish S</span>,
                 a Data Science Student &
                 Python Developer
-
             </h2>
 
-
             <p>
-
                 I am a B.Tech student passionate about
                 Data Science, Artificial Intelligence,
                 Machine Learning, Python, SQL and
@@ -1138,59 +1088,34 @@
                 I enjoy building intelligent applications,
                 solving real-world problems and continuously
                 improving my technical skills.
-
             </p>
-
 
             <!-- SOCIAL ICONS -->
 
             <div class="social">
 
-                <a href="https://github.com/Nithish2006-ui"
-                   target="_blank"
-                   title="GitHub">
-
+                <a href="https://github.com/Nithish2006-ui" target="_blank" title="GitHub">
                     <i class="fab fa-github"></i>
-
                 </a>
-
 
                 <a href="https://www.linkedin.com/in/nithish-s-6937b5297/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BymKCiCw8TQuhgWvvkJXerA%3D%3D"
-                   target="_blank"
-                   title="LinkedIn">
-
+                   target="_blank" title="LinkedIn">
                     <i class="fab fa-linkedin-in"></i>
-
                 </a>
 
-
-                <a href="https://www.instagram.com/_.nithishhhhh/"
-                   target="_blank"
-                   title="Instagram">
-
+                <a href="https://www.instagram.com/_.nithishhhhh/" target="_blank" title="Instagram">
                     <i class="fab fa-instagram"></i>
-
                 </a>
 
-
-                <a href="mailto:nithishsaravanan2006@gmail.com"
-                   title="Email">
-
+                <a href="mailto:nithishsaravanan2006@gmail.com" title="Email">
                     <i class="fas fa-envelope"></i>
-
                 </a>
 
             </div>
 
-
-            <a href="Nithish_S_Resume_Template2.pdf"
-               target="_blank"
-               class="btn primary">
-
+            <a href="Nithish_S_Resume_Template2.pdf" target="_blank" class="btn primary">
                 Download Resume
-
             </a>
-
 
         </div>
 
@@ -1204,94 +1129,41 @@
 
     <section class="services" id="services">
 
-
         <div class="section-title">
-
-            <h5>
-                WHAT I DO
-            </h5>
-
-            <h2>
-                My Services
-            </h2>
-
-            <p>
-                Technologies and areas I work with
-            </p>
-
+            <h5>WHAT I DO</h5>
+            <h2>My Services</h2>
+            <p>Technologies and areas I work with</p>
         </div>
-
 
         <div class="service-container">
 
-
             <div class="service-card">
-
                 <i class="fas fa-chart-line"></i>
-
-                <h3>
-                    Data Science
-                </h3>
-
-                <p>
-                    Data analysis, visualization and
-                    extracting useful insights from data.
-                </p>
-
+                <h3>Data Science</h3>
+                <p>Data analysis, visualization and extracting useful insights from data.</p>
             </div>
 
-
             <div class="service-card">
-
                 <i class="fab fa-python"></i>
-
-                <h3>
-                    Python Development
-                </h3>
-
-                <p>
-                    Developing Python applications and
-                    solving programming problems.
-                </p>
-
+                <h3>Python Development</h3>
+                <p>Developing Python applications and solving programming problems.</p>
             </div>
 
-
             <div class="service-card">
-
                 <i class="fas fa-robot"></i>
-
-                <h3>
-                    Machine Learning
-                </h3>
-
-                <p>
-                    Building machine learning models
-                    for real-world applications.
-                </p>
-
+                <h3>Machine Learning</h3>
+                <p>Building machine learning models for real-world applications.</p>
             </div>
 
             <div class="service-card">
-
                 <i class="fas fa-code"></i>
-
-                <h3>
-                    Web Development
-                </h3>
-
-                <p>
-                    Creating responsive and modern
-                    websites using HTML and CSS.
-                </p>
-
+                <h3>Web Development</h3>
+                <p>Creating responsive and modern websites using HTML and CSS.</p>
             </div>
-
 
         </div>
 
     </section>
-
 
 
 
@@ -1301,101 +1173,50 @@
 
     <section class="resume" id="resume">
 
-
         <div class="section-title">
-
-            <h5>
-                MY JOURNEY
-            </h5>
-
-            <h2>
-                Resume
-            </h2>
-
+            <h5>MY JOURNEY</h5>
+            <h2>Resume</h2>
         </div>
-
 
         <div class="timeline">
 
-
             <div class="timeline-item">
-
-                <h3>
-                    B.Tech Engineering
-                </h3>
-
-                <h4>
-                    Engineering Student
-                </h4>
-
+                <h3>B.Tech Engineering</h3>
+                <h4>Engineering Student</h4>
                 <p>
-
                     Currently pursuing my B.Tech degree
                     and developing my skills in programming,
                     Data Science and Artificial Intelligence.
-
                 </p>
-
             </div>
 
-
             <div class="timeline-item">
-
-                <h3>
-                    Python & Data Science
-                </h3>
-
-                <h4>
-                    Technical Learning
-                </h4>
-
+                <h3>Python & Data Science</h3>
+                <h4>Technical Learning</h4>
                 <p>
-
                     Learning Python, SQL, Data Analytics,
                     Machine Learning and Deep Learning
                     through academic and practical projects.
-
                 </p>
-
             </div>
 
-
             <div class="timeline-item">
-
-                <h3>
-                    Certification
-                </h3>
-
-                <h4>
-                    Infosys Springboard
-                </h4>
-
+                <h3>Certification</h3>
+                <h4>Infosys Springboard</h4>
                 <p>
-
                     Completed technical learning programs
                     related to Python, Artificial Intelligence
                     and Deep Learning.
-
                 </p>
-
             </div>
 
-
         </div>
-
 
         <div style="text-align:center; margin-top:40px;">
-
-            <a href="Nithish_S_Resume_Template2.pdf"
-               target="_blank"
-               class="btn primary">
-
+            <a href="Nithish_Resume_1.pdf" target="_blank" class="btn primary">
                 View Resume
-
             </a>
-
         </div>
-
 
     </section>
 
@@ -1407,68 +1228,44 @@
 
     <section class="projects" id="projects">
 
-
         <div class="section-title">
-
-            <h5>
-                MY WORK
-            </h5>
-
-            <h2>
-                Recent Projects
-            </h2>
-
-            <p>
-                Some of my technical projects
-            </p>
-
+            <h5>MY WORK</h5>
+            <h2>Recent Projects</h2>
+            <p>Some of my technical projects</p>
         </div>
-
 
         <div class="project-container">
 
-
-            <!--  PROJECTS 1 -->
+            <!--  PROJECT 1 -->
 
             <div class="project-card">
 
                 <div class="project-image">
-
                     <i class="fas fa-brain"></i>
-
                 </div>
-
 
                 <div class="project-content">
 
-                    <h3>
-                        Healthcare Diagnostics and Treatment
-                    </h3>
+                    <h3>Healthcare Diagnostics and Treatment</h3>
 
                     <p>
-
-                        An AI-based system that assists in diagnosing diseases and recommending 
+                        An AI-based system that assists in diagnosing diseases and recommending
                         suitable treatment options
                         based on patient symptoms and medical history..
-
                     </p>
 
                     <div class="project-tech">
-
                         Python | AI | Machine Learning
-
                     </div>
 
-
                     <a href="https://github.com/Nithish2006-ui/-Healthcare-Diagnostics-and-Treatment"
-                       target="_blank"
-                       class="btn secondary">
-                          GitHub
+                       target="_blank" class="btn secondary">
+                        GitHub
                     </a>
+
                 </div>
 
             </div>
-
 
 
             <!--  PROJECT 2 -->
@@ -1476,42 +1273,30 @@
             <div class="project-card">
 
                 <div class="project-image">
-
                     <i class="fas fa-calendar-alt"></i>
-
                 </div>
-
 
                 <div class="project-content">
 
-                    <h3>
-                        Car sales Prediction
-                    </h3>
+                    <h3>Car sales Prediction</h3>
 
                     <p>
-
-                        Predicting the resale price of used cars using regression models trained 
+                        Predicting the resale price of used cars using regression models trained
                         on real listing data (brand, showroom price, mileage, fuel type, ownership history, and more).
-
                     </p>
 
                     <div class="project-tech">
-
-                        Python | ML 
-
+                        Python | ML
                     </div>
 
-
                     <a href="https://github.com/yourusername/Smart Timetable Scheduler"
-                    target="_blank"
-                    class="btn secondary">
+                       target="_blank" class="btn secondary">
                         GitHub
-                       </a>
+                    </a>
 
                 </div>
 
             </div>
-
 
 
             <!--  PROJECT 3 -->
@@ -1519,43 +1304,31 @@
             <div class="project-card">
 
                 <div class="project-image">
-
                     <i class="fas fa-globe"></i>
-
                 </div>
-
 
                 <div class="project-content">
 
-                    <h3>
-                        Personal CodeFolio
-                    </h3>
+                    <h3>Personal CodeFolio</h3>
 
                     <p>
-
                         A responsive personal portfolio website
                         created to showcase my skills, projects
                         and achievements.
-
                     </p>
 
                     <div class="project-tech">
-
                         HTML | CSS | JavaScript
-
                     </div>
 
                     <a href="https://github.com/yourusername/AI-Internship-Recommendation"
-                       target="_blank"
-                       class="btn secondary">
-                           Live Demo
+                       target="_blank" class="btn secondary">
+                        Live Demo
                     </a>
-                    
 
                 </div>
 
             </div>
-
 
         </div>
 
@@ -1569,86 +1342,33 @@
 
     <section class="certificates" id="certificates">
 
-
         <div class="section-title">
-
-            <h5>
-                ACHIEVEMENTS
-            </h5>
-
-            <h2>
-                Certificates
-            </h2>
-
+            <h5>ACHIEVEMENTS</h5>
+            <h2>Certificates</h2>
         </div>
-
 
         <div class="certificate-container">
 
-
             <div class="certificate-card">
-
                 <i class="fab fa-python"></i>
-
-                <h3>
-                    Python Certificate
-                </h3>
-
-                <p>
-                    Python programming certification.
-                </p>
-
-                <a href="Python.pdf"
-                       target="_blank"
-                       class="btn secondary">
-                          View Certificate
-                    </a>
-
+                <h3>Python Certificate</h3>
+                <p>Python programming certification.</p>
+                <a href="Python.pdf" target="_blank" class="btn secondary">View Certificate</a>
             </div>
 
-
             <div class="certificate-card">
-
                 <i class="fas fa-brain"></i>
-
-                <h3>
-                    Deep Learning
-                </h3>
-
-                <p>
-                    Deep Learning for Developers.
-                </p>
-
-               <a href="Deep Learning.pdf"
-                       target="_blank"
-                       class="btn secondary">
-                          View Certificate
-                    </a>
-
-
+                <h3>Deep Learning</h3>
+                <p>Deep Learning for Developers.</p>
+                <a href="Deep Learning.pdf" target="_blank" class="btn secondary">View Certificate</a>
             </div>
-
 
             <div class="certificate-card">
-
                 <i class="fas fa-robot"></i>
-
-                <h3>
-                    Artificial Intelligence
-                </h3>
-
-                <p>
-                    Artificial Intelligence certification.
-                </p>
-
-                <a href="Artifical Intelligence.pdf"
-                       target="_blank"
-                       class="btn secondary">
-                          View Certificate
-                    </a>
-
+                <h3>Artificial Intelligence</h3>
+                <p>Artificial Intelligence certification.</p>
+                <a href="Artifical Intelligence.pdf" target="_blank" class="btn secondary">View Certificate</a>
             </div>
-
 
         </div>
 
@@ -1662,133 +1382,65 @@
 
     <section class="contact" id="contact">
 
-
         <div class="section-title">
-
-            <h5>
-                GET IN TOUCH
-            </h5>
-
-            <h2>
-                Contact Me
-            </h2>
-
+            <h5>GET IN TOUCH</h5>
+            <h2>Contact Me</h2>
         </div>
-
 
         <div class="contact-container">
 
-
             <div class="contact-info">
 
-                <h3>
-                    Let's work together
-                </h3>
-
+                <h3>Let's work together</h3>
 
                 <p>
-
                     I'm interested in Data Science,
                     Machine Learning, Python development
                     and technology projects.
 
                     Feel free to contact me.
-
                 </p>
 
-
                 <div class="contact-item">
-
                     <i class="fas fa-envelope"></i>
-
-                    <span>
-                        nithishsaravanan2006@gmail.com
-                    </span>
-
+                    <span>nithishsaravanan2006@gmail.com</span>
                 </div>
-
 
                 <div class="contact-item">
-                     <a href="https://www.linkedin.com/in/nithish-s-6937b5297/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BymKCiCw8TQuhgWvvkJXerA%3D%3D"
-                   target="_blank"
-                   title="LinkedIn">
-
-                    <i class="fab fa-linkedin-in"></i>
-
-                </a>
-
-
-                    <span>
-                        LinkedIn
-                    </span>
-
+                    <a href="https://www.linkedin.com/in/nithish-s-6937b5297/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BymKCiCw8TQuhgWvvkJXerA%3D%3D"
+                       target="_blank" title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <span>LinkedIn</span>
                 </div>
-
 
                 <div class="contact-item">
-                    <a href="https://github.com/Nithish2006-ui"
-                   target="_blank"
-                   title="GitHub">
-
-                    <i class="fab fa-github"></i>
-
-                </a>
-
-                    <span>
-                        GitHub
-                    </span>
-
+                    <a href="https://github.com/Nithish2006-ui" target="_blank" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <span>GitHub</span>
                 </div>
-
 
             </div>
 
 
+            <!-- CONTACT FORM (saved to Firebase Firestore) -->
 
-            <form id="contactForm" class="contact-form"
-                  action="https://formspree.io/f/xaeypynq"
-                  method="POST">
+            <form id="contactForm" class="contact-form">
 
+                <input type="text" name="Name" placeholder="Your Name" required>
 
-                <input
-                    type="text"
-                    name="Name"
-                    placeholder="Your Name"
-                    required>
+                <input type="email" name="Email" placeholder="Your Email" required>
 
+                <input type="text" name="Subject" placeholder="Subject" required>
 
-                <input
-                    type="email"
-                    name="Email"
-                    placeholder="Your Email"
-                    required>
+                <textarea name="Message" placeholder="Your Message" required></textarea>
 
-
-                <input
-                    type="text"
-                    name="Subject"
-                    placeholder="Subject">
-
-
-                <textarea
-                    name="Message"
-                    placeholder="Your Message"
-                    required></textarea>
-
-
-                <button
-                    type="submit"
-                    class="btn primary">
-
-                    Send Message
-
-                </button>
+                <button type="submit" class="btn primary">Send Message</button>
 
                 <p id="formStatus" class="form-status"></p>
 
-
             </form>
-
 
         </div>
 
@@ -1801,21 +1453,17 @@
     ========================= -->
 
     <footer>
-
         <p>
-
             © 2026 Nithish S |
             Data Science Portfolio |
             All Rights Reserved
-
         </p>
-
     </footer>
 
 
 
     <!-- =========================
-         TYPING SCRIPT
+         TYPING + NAVBAR SCRIPT
     ========================= -->
 
     <script>
@@ -1830,63 +1478,43 @@
         let charIndex = 0;
         let deleting = false;
 
-        const typingElement =
-            document.querySelector(".typing");
+        const typingElement = document.querySelector(".typing");
 
 
         function typeEffect() {
 
-            const currentWord =
-                words[wordIndex];
-
+            const currentWord = words[wordIndex];
 
             if (!deleting) {
 
-                typingElement.textContent =
-                    currentWord.substring(0, charIndex + 1);
-
+                typingElement.textContent = currentWord.substring(0, charIndex + 1);
                 charIndex++;
 
-
                 if (charIndex === currentWord.length) {
-
                     deleting = true;
-
                     setTimeout(typeEffect, 1500);
-
                     return;
                 }
 
             } else {
 
-                typingElement.textContent =
-                    currentWord.substring(0, charIndex - 1);
-
+                typingElement.textContent = currentWord.substring(0, charIndex - 1);
                 charIndex--;
 
-
                 if (charIndex === 0) {
-
                     deleting = false;
-
                     wordIndex++;
 
                     if (wordIndex === words.length) {
                         wordIndex = 0;
                     }
-
                 }
 
             }
 
-
-            setTimeout(
-                typeEffect,
-                deleting ? 60 : 120
-            );
+            setTimeout(typeEffect, deleting ? 60 : 120);
 
         }
-
 
         typeEffect();
 
@@ -1896,26 +1524,16 @@
         ========================= */
 
         const navLinks = document.querySelectorAll("nav ul li a");
-
         const sections = document.querySelectorAll("section[id]");
-
 
         /* Change active menu when clicked */
 
         navLinks.forEach(link => {
-
             link.addEventListener("click", function () {
-
-                navLinks.forEach(item => {
-                    item.classList.remove("active");
-                });
-
+                navLinks.forEach(item => item.classList.remove("active"));
                 this.classList.add("active");
-
             });
-
         });
-
 
         /* Change active menu while scrolling */
 
@@ -1924,65 +1542,79 @@
             let current = "home";
 
             sections.forEach(section => {
-
                 const sectionTop = section.offsetTop - 120;
-
                 if (window.scrollY >= sectionTop) {
                     current = section.getAttribute("id");
                 }
-
             });
 
             navLinks.forEach(link => {
-
                 link.classList.remove("active");
-
                 if (link.getAttribute("href") === "#" + current) {
                     link.classList.add("active");
                 }
-
             });
 
         });
 
+    </script>
 
-        /* =========================
-           CONTACT FORM (Formspree AJAX)
-        ========================= */
+
+    <!-- =========================
+         FIREBASE (Firestore) CONTACT FORM
+    ========================= -->
+
+    <script type="module">
+
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+        import {
+            getFirestore, collection, addDoc, serverTimestamp
+        } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyAIY4XPXkifHK2Xapfy6kDl1nBp4lSzid4",
+            authDomain: "personal-portfolio-130d5.firebaseapp.com",
+            projectId: "personal-portfolio-130d5",
+            storageBucket: "personal-portfolio-130d5.firebasestorage.app",
+            messagingSenderId: "257697632380",
+            appId: "1:257697632380:web:88c0bd900abc843c0d39f9"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
 
         const contactForm = document.getElementById("contactForm");
         const formStatus = document.getElementById("formStatus");
+        const submitBtn = contactForm.querySelector("button[type='submit']");
 
-        contactForm.addEventListener("submit", function (e) {
+        contactForm.addEventListener("submit", async (e) => {
 
             e.preventDefault();
 
-            const formData = new FormData(contactForm);
+            const data = {
+                name: contactForm.elements["Name"].value.trim(),
+                email: contactForm.elements["Email"].value.trim(),
+                subject: contactForm.elements["Subject"].value.trim(),
+                message: contactForm.elements["Message"].value.trim(),
+                createdAt: serverTimestamp()
+            };
 
+            submitBtn.disabled = true;
             formStatus.textContent = "Sending...";
             formStatus.className = "form-status";
 
-            fetch(contactForm.action, {
-                method: "POST",
-                body: formData,
-                headers: {
-                    "Accept": "application/json"
-                }
-            })
-            .then(response => {
-                if (response.ok) {
-                    formStatus.textContent = "Thanks! Your message has been sent.";
-                    formStatus.className = "form-status success";
-                    contactForm.reset();
-                } else {
-                    formStatus.textContent = "Oops! Something went wrong. Please try again.";
-                    formStatus.className = "form-status error";
-                }
-            })
-            .catch(() => {
-                formStatus.textContent = "Network error. Please try again later.";
+            try {
+                await addDoc(collection(db, "contactMessages"), data);
+                formStatus.textContent = "Thanks! Your message has been sent.";
+                formStatus.className = "form-status success";
+                contactForm.reset();
+            } catch (error) {
+                console.error("Firebase error:", error);
+                formStatus.textContent = "Oops! Something went wrong. Please try again.";
                 formStatus.className = "form-status error";
-            });
+            } finally {
+                submitBtn.disabled = false;
+            }
 
         });
 
